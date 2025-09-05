@@ -1,3 +1,3 @@
 # SoftwareDevelopment
-java Concepts
-SQl Concepts
+# java Concepts
+# SQl Concepts
